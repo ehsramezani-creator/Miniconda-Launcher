@@ -2,7 +2,8 @@
 
 ## Idea Backlog
 
-This file is the central backlog for project ideas.
+This file is the central backlog for project ideas. Items marked `[x]` were
+implemented in version 2.1.0.
 
 Project rule:
 
@@ -16,19 +17,19 @@ Project rule:
 
 - [ ] Toolbar
 - [ ] Menu Bar
-- [ ] Icons
+- [x] Icons
 - [ ] Environment TreeView
-- [ ] Dark Theme
-- [ ] Light Theme
+- [x] Dark Theme
+- [x] Light Theme
 - [ ] Resizable panels
 
 ---
 
 # Launcher
 
-- [ ] ProgramRow Class
-- [ ] PID-based running status detection
-- [ ] Automatic program status refresh
+- [x] ProgramRow Class
+- [x] PID-based running status detection
+- [x] Automatic program status refresh
 - [ ] Add custom launchers
 - [ ] Favorite Programs
 
@@ -59,7 +60,7 @@ Project rule:
 
 # Logs
 
-- [ ] Log Window
+- [x] Log Window
 - [ ] History
 - [ ] Export Logs
 
@@ -67,7 +68,7 @@ Project rule:
 
 # Performance
 
-- [ ] Background Thread
+- [x] Background Thread
 - [ ] Task Queue
 - [ ] Progress Bar
 - [ ] Cancel Running Task
@@ -76,7 +77,7 @@ Project rule:
 
 # Settings
 
-- [ ] Settings Window
+- [x] Settings Window
 - [ ] Startup Options
 - [ ] Default Environment
 - [ ] Default Launcher
