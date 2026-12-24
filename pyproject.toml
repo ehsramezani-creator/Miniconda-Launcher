@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "miniconda-launcher-pro"
+dynamic = ["version"]
+description = "Windows Tkinter dashboard for Conda environments and project launchers."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ehsan Ramezani" }]
+keywords = ["anaconda", "conda", "jupyter", "miniconda", "tkinter", "vscode", "windows"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Win32 (MS Windows)",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: User Interfaces",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/ehsramezani-creator/Miniconda-Launcher"
+Repository = "https://github.com/ehsramezani-creator/Miniconda-Launcher"
+Issues = "https://github.com/ehsramezani-creator/Miniconda-Launcher/issues"
+
+[project.gui-scripts]
+miniconda-launcher = "main:main"
+
+[tool.setuptools]
+py-modules = ["config", "conda_manager", "launcher", "main", "theme", "ui"]
+
+[tool.setuptools.dynamic]
+version = { attr = "config.VERSION" }
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+extend-exclude = ["icons", "docs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "C4", "SIM", "W"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["config", "conda_manager", "launcher", "theme", "ui"]
